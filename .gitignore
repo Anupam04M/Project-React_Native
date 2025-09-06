@@ -1,8 +1,8 @@
-# Node / Express
+# Backend
 backend/node_modules/
 backend/.env
 
-# React Native / Expo
+# Frontend
 Sports_Team_Selection/node_modules/
 Sports_Team_Selection/.expo/
 Sports_Team_Selection/.expo-shared/
@@ -13,7 +13,3 @@ Sports_Team_Selection/ios/
 npm-debug.log
 yarn-debug.log
 yarn-error.log
-
-# OS
-.DS_Store
-Thumbs.db
